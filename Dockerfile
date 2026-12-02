@@ -9,7 +9,7 @@
 # file is created and deleted WITHIN each RUN, so the token is never stored
 # in an image layer or the buildx cache. GPR_USERNAME only carries the
 # account name — not sensitive — as a normal build arg.
-FROM maven:3.9-eclipse-temurin-26 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 WORKDIR /workspace
 ARG GPR_USERNAME=
 
