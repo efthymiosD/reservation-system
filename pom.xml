@@ -24,7 +24,7 @@
              Drop once a Boot patch manages >= 11.0.25. -->
         <tomcat.version>11.0.25</tomcat.version>
         <spring-modulith.version>2.2.0</spring-modulith.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.3.1</springdoc.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <lombok.version>1.18.48</lombok.version>
         <jackson2.version>2.23.0</jackson2.version>
